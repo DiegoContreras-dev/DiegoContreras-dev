@@ -4,7 +4,7 @@ Estudiante de Ingeniería en Tecnologías de la Información en la Universidad C
 
 ## Stack
 
-**Lenguajes:** Go, TypeScript, Python, C++, C#, Java, SQL
+**Lenguajes:** Go, TypeScript, JavaScript, Python, Java, SQL
 
 **Web:** Next.js, React, Node.js, ASP.NET
 
